@@ -56,12 +56,53 @@ body {
     position: absolute;
     width: 10%;
     transform: translate(-50%, -50%);
+    width: 30px; 
 }
- 
+ .gift1{
+    height: 10px;
+ }
 .gift:hover {
     transform: translate(-50%, -50%) scale(1.2);
 }
  
 #tree.placing .gift {
     pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+#picker input[value="gift1.png"] + img {
+    transform: rotate(180deg);
+}
+
+.gift.icicle {
+    transform: translate(-50%, -50%) rotate(180deg);
+}
+
+.gift.icicle:hover {
+    transform: translate(-50%, -50%) rotate(180deg) scale(1.2);
 }
