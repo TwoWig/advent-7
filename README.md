@@ -1,1 +1,1 @@
-This is a Christmas tree that you can put gifts on for all to see!
+This is a Christmas tree that you can put gifts on for all to see! You can add a ornament by clicking the button on the bottom, selecting a spot on the tree, then writing a note and hanging it for all to see!
